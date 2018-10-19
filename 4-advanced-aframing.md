@@ -8,7 +8,11 @@ moving through scenes
 An Interactive Game:  [low-poly tutorial](https://hacks.mozilla.org/2018/03/immersive-aframe-low-poly/)
 
 [Systems](https://aframe.io/docs/0.8.0/core/systems.html)  
-
+  
+D3 & data visualization:  [dolla billz](https://medium.com/@ajsdo222/creating-an-interactive-data-visualization-with-a-frame-and-d3-js-fbae36b9da8a)  
+  
+[Interactive control panels](https://github.com/etiennepinchon/aframe-material)  
+  
 Using [DOM events](https://aframe.io/docs/0.8.0/introduction/javascript-events-dom-apis.html) for cool interactions  
 
 Using Three.js directly:
