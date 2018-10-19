@@ -8,6 +8,10 @@ An Interactive Game:
 
 Using [DOM events](https://aframe.io/docs/0.8.0/introduction/javascript-events-dom-apis.html) for cool interactions
 
+Using Three.js directly:
+* [interactive examples](https://repl.it/@colevandersWands/cjgammon-examples)  
+* come ask us for more if you like this  
+
 Physics:
 * https://hacks.mozilla.org/2017/05/having-fun-with-physics-and-a-frame/
 * https://github.com/donmccurdy/aframe-physics-system
