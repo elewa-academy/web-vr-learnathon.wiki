@@ -5,6 +5,8 @@ Concepts in VR UX:
 * [Viewer Trust](https://medium.com/the-language-of-vr/virtual-reality-s-fundamental-question-ee94763a917d)   
 * Viewer Empowerment: [viewer choice](https://medium.com/the-language-of-vr/how-to-greet-a-rebel-unlocking-the-storyteller-in-vr-d40b2cc05f55), [structuring stories](https://www.raindance.org/virtual-reality-vr-storytelling-structure/)
 
+> __DISCLAIMER__:  Aframe is very new and actively developed. Many examples online are from over a year ago and may already not work as expected with Aframe 0.8.0.  So be warned
+
 From the docs:
 * [Aframe's intro to Aframe](https://aframe.io/docs/0.8.0/introduction/)  
 * [Aframe's community page](https://aframe.io/community/)  
