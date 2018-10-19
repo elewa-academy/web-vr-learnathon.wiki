@@ -1,3 +1,8 @@
+Ways to inspect a scene:
+* 
+
+
+On Aframe:
 * https://aframe.io/docs/0.8.0/introduction/vr-headsets-and-webvr-browsers.html
 * https://aframe.io/docs/0.8.0/introduction/html-and-primitives.html
 * https://aframe.io/docs/0.8.0/introduction/entity-component-system.html
