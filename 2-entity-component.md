@@ -22,4 +22,5 @@ Cool Environments to try:
 * [cube room](https://poly.google.com/view/1fahMeqZOw_)  
 * [terrain model component](https://github.com/bryik/aframe-terrain-model-component)
 * [mountain generator](https://ngokevin.github.io/kframe/components/mountain/) 
-* [particles](https://www.npmjs.com/package/aframe-particle-system-component)
+* [particles](https://www.npmjs.com/package/aframe-particle-system-component)  
+* [ocean](https://github.com/donmccurdy/aframe-extras/blob/master/src/primitives/a-ocean.js)  
