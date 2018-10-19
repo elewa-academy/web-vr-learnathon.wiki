@@ -1,4 +1,4 @@
-[WebVR](WebVR)  
+[WebVR](home)  
 [0: Aframe](0-aframe)  
 [1: Basic Scene](1-basic-scene)  
 [2: Entity/Component](2-entity-component)  
