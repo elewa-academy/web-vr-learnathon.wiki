@@ -5,13 +5,13 @@ Concepts in VR UX:
 * [Viewer Trust](https://medium.com/the-language-of-vr/virtual-reality-s-fundamental-question-ee94763a917d)   
 * Viewer Empowerment: [viewer choice](https://medium.com/the-language-of-vr/how-to-greet-a-rebel-unlocking-the-storyteller-in-vr-d40b2cc05f55), [structuring stories](https://www.raindance.org/virtual-reality-vr-storytelling-structure/)
 
+From the docs:
 * [Aframe's intro to Aframe](https://aframe.io/docs/0.8.0/introduction/)  
 * [Aframe's community page](https://aframe.io/community/)  
 * [Aframe Slack](https://aframevr-slack.herokuapp.com)  
 * [Aframe Blog](https://aframe.io/blog/)  
 
 ## Tools & Libraries
-
 * [Overview](http://empactlabs.co/webvr-api-vs-a-frame-whats-the-difference/)
 
 ### Web VR
