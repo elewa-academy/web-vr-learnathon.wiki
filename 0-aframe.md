@@ -1,5 +1,7 @@
-Ways to inspect a scene:
-* 
+Ways to look inside your scene:  
+* [Aframe Inspector](https://github.com/aframevr/aframe-inspector)  
+* Browser dev tools  
+* The source code  
 
 
 On Aframe:
