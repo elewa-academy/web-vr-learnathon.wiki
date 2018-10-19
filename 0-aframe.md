@@ -2,7 +2,6 @@
 * https://aframe.io/docs/0.8.0/introduction/html-and-primitives.html
 * https://aframe.io/docs/0.8.0/introduction/entity-component-system.html
 * https://aframe.io/docs/0.8.0/introduction/javascript-events-dom-apis.html
-* https://aframe.io/docs/0.8.0/introduction/javascript-events-dom-apis.html
 * https://aframe.io/docs/0.8.0/introduction/visual-inspector-and-dev-tools.html
 * https://aframe.io/docs/0.8.0/components/link.html
 
