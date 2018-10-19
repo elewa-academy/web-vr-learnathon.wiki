@@ -1,12 +1,15 @@
-* [advanced community components](https://aframe.io/aframe-registry/)
-* [recording experiences](https://blog.mozvr.com/a-saturday-night/)  
+moving through scenes
+* [check-points](https://github.com/donmccurdy/aframe-extras/blob/master/src/misc/checkpoint.js) - cool and not too hard  
+* [controls](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls)  
+ 
+[advanced community components](https://aframe.io/aframe-registry/)
+[recording experiences](https://blog.mozvr.com/a-saturday-night/)  
 
-An Interactive Game:
-* [low-poly tutorial](https://hacks.mozilla.org/2018/03/immersive-aframe-low-poly/)
+An Interactive Game:  [low-poly tutorial](https://hacks.mozilla.org/2018/03/immersive-aframe-low-poly/)
 
 [Systems](https://aframe.io/docs/0.8.0/core/systems.html)  
 
-Using [DOM events](https://aframe.io/docs/0.8.0/introduction/javascript-events-dom-apis.html) for cool interactions
+Using [DOM events](https://aframe.io/docs/0.8.0/introduction/javascript-events-dom-apis.html) for cool interactions  
 
 Using Three.js directly:
 * [interactive examples](https://repl.it/@colevandersWands/cjgammon-examples)  
