@@ -24,3 +24,5 @@ Cool Environments to try:
 * [mountain generator](https://ngokevin.github.io/kframe/components/mountain/) 
 * [particles](https://www.npmjs.com/package/aframe-particle-system-component)  
 * [ocean](https://github.com/donmccurdy/aframe-extras/blob/master/src/primitives/a-ocean.js)  
+
+[crawling cursor](https://github.com/jujunjun110/aframe-crawling-cursor)  
