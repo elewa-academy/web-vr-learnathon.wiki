@@ -1,0 +1,24 @@
+* [advanced community components](https://aframe.io/aframe-registry/)
+* [recording experiences](https://blog.mozvr.com/a-saturday-night/)  
+
+An Interactive Game:
+* [low-poly tutorial](https://hacks.mozilla.org/2018/03/immersive-aframe-low-poly/)
+
+[Systems](https://aframe.io/docs/0.8.0/core/systems.html)  
+
+Using [DOM events](https://aframe.io/docs/0.8.0/introduction/javascript-events-dom-apis.html) for cool interactions
+
+Physics:
+* https://hacks.mozilla.org/2017/05/having-fun-with-physics-and-a-frame/
+* https://github.com/donmccurdy/aframe-physics-system
+
+Embedding VR in 2d websites:
+* How to do this interesting and meaningful ways?  
+* [native component](https://aframe.io/docs/0.8.0/components/embedded.html)  
+
+Deeper explorations:  
+* Working directly with Three.js
+* Using custom shaders  
+* [kframe](https://github.com/ngokevin/kframe)
+    * especially [state](https://github.com/ngokevin/kframe/tree/master/components/state/)  
+* [extreme audio](https://github.com/etiennepinchon/aframe-resonance)  
