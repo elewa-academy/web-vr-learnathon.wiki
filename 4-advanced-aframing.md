@@ -35,3 +35,4 @@ Deeper explorations:
 * [kframe](https://github.com/ngokevin/kframe)
     * especially [state](https://github.com/ngokevin/kframe/tree/master/components/state/)  
 * [extreme audio](https://github.com/etiennepinchon/aframe-resonance)  
+  
