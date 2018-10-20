@@ -24,7 +24,8 @@ Physics:
 * https://github.com/donmccurdy/aframe-physics-system
 
 Embedding VR in 2d websites:
-* How to do this interesting and meaningful ways?  
+* technically easy, but how to make it meaningful?  
+* dom events can travel between the VR scene and the rest of the site    
 * [native component](https://aframe.io/docs/0.8.0/components/embedded.html)  
 
 [Go controller](https://github.com/aframevr/aframe/blob/master/docs/components/oculus-go-controls.md)  
