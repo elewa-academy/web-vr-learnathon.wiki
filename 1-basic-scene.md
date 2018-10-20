@@ -4,8 +4,10 @@
 Optimizing assets
 * [samsung article](https://medium.com/samsung-internet-dev/optimising-a-frame-assets-for-faster-starts-4ec3bd35c6fc) * [reducing file size](https://shkspr.mobi/blog/2016/08/reducing-the-filesize-of-complex-3d-obj-models/)
 * [optimizing for mobile](https://hacks.mozilla.org/2017/07/optimizing-performance-of-a-frame-scenes-for-mobile-devices/)
-
-
+  
+General info: calling assets by URL is a headache  
+* save some time and upload the whole asset to your project   
+  
 Aframe docs links
 * https://aframe.io/docs/0.8.0/guides/building-a-basic-scene.html
 * https://aframe.io/docs/0.8.0/core/scene.html
