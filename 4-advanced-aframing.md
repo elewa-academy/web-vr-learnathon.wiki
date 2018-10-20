@@ -28,6 +28,10 @@ Using [DOM events](https://aframe.io/docs/0.8.0/introduction/javascript-events-d
 Physics:
 * https://hacks.mozilla.org/2017/05/having-fun-with-physics-and-a-frame/
 * https://github.com/donmccurdy/aframe-physics-system
+  
+Global state:  
+* [aframe systems](https://github.com/aframevr/aframe/blob/master/docs/core/systems.md)  
+* [kframe state component](https://github.com/ngokevin/kframe/tree/master/components/state/)  
 
 Embedding VR in 2d websites:
 * technically easy, but how to make it meaningful?  
@@ -41,7 +45,6 @@ Go controller:
 Deeper explorations:  
 * Working directly with Three.js
 * Using custom shaders  
-* [kframe](https://github.com/ngokevin/kframe)
-    * especially [state](https://github.com/ngokevin/kframe/tree/master/components/state/)  
+* [kframe](https://github.com/ngokevin/kframe)  
 * [extreme audio](https://github.com/etiennepinchon/aframe-resonance)  
   
