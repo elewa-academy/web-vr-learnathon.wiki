@@ -26,6 +26,7 @@ Using [DOM events](https://aframe.io/docs/0.8.0/introduction/javascript-events-d
 * use the mouse (instead of cursor) to trigger events in your scene    
 
 Physics:
+* [a replit](https://repl.it/@colevandersWands/aframe-physics)  
 * https://hacks.mozilla.org/2017/05/having-fun-with-physics-and-a-frame/
 * https://github.com/donmccurdy/aframe-physics-system
   
