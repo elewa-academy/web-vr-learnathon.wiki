@@ -22,4 +22,6 @@ Aframe docs links
 
 setting camera rotation on load:
 * [a stack overflow](https://stackoverflow.com/questions/36677671/aframe-set-camera-position-at-runtime)  
-* 
+
+
+[Assets with a texture png](https://stackoverflow.com/questions/49712201/why-a-frame-is-not-loading-obj-png-textures-from-maya)  
