@@ -8,9 +8,10 @@
     * explicit information like a narrator, or instructions  
     * implicit information like bubbles if you're under water  
 * [awesome sound example](https://ianpetrarca.com/room-simulator/)  
+* [howler.js sound library](https://github.com/goldfire/howler.js)  
 * animations: [video](https://www.youtube.com/watch?v=SyU9dEt7tNs&list=PLetu2kRAyoeBhF9gBlUkUpjwO3mBVlTO1&index=4), [article](https://blog.prototypr.io/learning-a-frame-how-to-do-animations-2aac1ae461da)    
 * [really cool google-mapsy thing](https://github.com/anselm/aterrain)  
-* [mixins](https://aframe.io/docs/0.8.0/core/mixins.html)
+* [mixins](https://aframe.io/docs/0.8.0/core/mixins.html)  
 
 Frome the docs:
 * https://aframe.io/docs/0.8.0/core/entity.html
