@@ -18,4 +18,8 @@ Aframe docs links
 * https://aframe.io/docs/0.8.0/introduction/developing-with-threejs.html
 * https://aframe.io/docs/0.8.0/core/asset-management-system.html
 * https://aframe.io/docs/0.8.0/introduction/models.html
-* https://cdn.aframe.io
+* https://cdn.aframe.io  
+
+setting camera rotation on load:
+* [a stack overflow](https://stackoverflow.com/questions/36677671/aframe-set-camera-position-at-runtime)  
+* 
