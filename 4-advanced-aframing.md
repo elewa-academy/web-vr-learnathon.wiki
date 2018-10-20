@@ -1,7 +1,10 @@
 moving through scenes
 * [check-points](https://github.com/donmccurdy/aframe-extras/blob/master/src/misc/checkpoint.js) - cool and not too hard  
 * [controls](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls)  
- 
+* [movement-controls](https://stackoverflow.com/questions/50896457/how-to-use-oculus-go-trackpad-to-move-in-aframe) - (flying!)  
+not going through walls  
+* [not going through walls](https://stackoverflow.com/questions/43461331/preventing-camera-from-going-through-aframe-object)
+* [physics system](https://github.com/donmccurdy/aframe-physics-system)   
 
 Using Three.js directly:
 * [interactive examples](https://repl.it/@colevandersWands/cjgammon-examples)  
