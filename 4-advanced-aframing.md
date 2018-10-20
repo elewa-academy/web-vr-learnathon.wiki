@@ -2,6 +2,11 @@ moving through scenes
 * [check-points](https://github.com/donmccurdy/aframe-extras/blob/master/src/misc/checkpoint.js) - cool and not too hard  
 * [controls](https://github.com/donmccurdy/aframe-extras/tree/master/src/controls)  
  
+
+Using Three.js directly:
+* [interactive examples](https://repl.it/@colevandersWands/cjgammon-examples)  
+* come ask us for more if you like this
+
 [advanced community components](https://aframe.io/aframe-registry/)
 [recording experiences](https://blog.mozvr.com/a-saturday-night/)  
 
@@ -13,11 +18,9 @@ D3 & data visualization:  [dolla billz](https://medium.com/@ajsdo222/creating-an
   
 [Interactive control panels](https://github.com/etiennepinchon/aframe-material)  
   
-Using [DOM events](https://aframe.io/docs/0.8.0/introduction/javascript-events-dom-apis.html) for cool interactions  
-
-Using Three.js directly:
-* [interactive examples](https://repl.it/@colevandersWands/cjgammon-examples)  
-* come ask us for more if you like this  
+Using [DOM events](https://aframe.io/docs/0.8.0/introduction/javascript-events-dom-apis.html) for  
+* [kframe event component](https://github.com/ngokevin/kframe/tree/master/components/event-set/)    
+* use the mouse (instead of cursor) to trigger events in your scene    
 
 Physics:
 * https://hacks.mozilla.org/2017/05/having-fun-with-physics-and-a-frame/
@@ -28,7 +31,9 @@ Embedding VR in 2d websites:
 * dom events can travel between the VR scene and the rest of the site    
 * [native component](https://aframe.io/docs/0.8.0/components/embedded.html)  
 
-[Go controller](https://github.com/aframevr/aframe/blob/master/docs/components/oculus-go-controls.md)  
+Go controller:
+* [co-controller component](https://github.com/aframevr/aframe/blob/master/docs/components/oculus-go-controls.md)  
+* [laser-controls](https://aframe.io/aframe/examples/test/laser-controls/) can work too  
 
 Deeper explorations:  
 * Working directly with Three.js
