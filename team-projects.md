@@ -2,7 +2,7 @@ Please share, steal, and build on each other's projects.
 This is what separates us from the animals (unity developers)
 * [Ludo](https://vr-training1--ludovic7127.repl.co/)
 * [Team Stayedthelatest](https://elewa-academy.github.io/web-vr-learnathon)  
-    * [Victor](https://repl.it/@vic0707/WanSnappyAdministration) 
+    * [Victor](https://repl.it/@vic0707/MerryLateLanserver) 
     * [Tobias](https://repl.it/@Teebusch/prisonbreak) 
     * [Jorge](https://repl.it/@JorgeJuan/learnathon-examples)  
 * [Bram](https://repl.it/@BramVan6/learnathon-examples)  
