@@ -7,7 +7,7 @@ __What worked & what didn't:__
 __Ideas for improvement:__
 * better & simpler live collaborative workflow than repl.its or github  
     * develop & export assets and scenes from vr (with no need for a terminal)   
-    * [google blocks](https://vr.google.com/blocks/)  
+    * [a-painter](https://aframe.io/a-painter/), [google blocks](https://vr.google.com/blocks/)  
 * have challenges ready for each step  
     * "if you don't know what to do, try this ..."  
     * scenes to replicate (without inspecting)  
