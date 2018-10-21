@@ -20,8 +20,11 @@ __Ideas for improvement:__
     * what can be found, what needs to be custom
     * plan them intentionally, not for their own sake  
 * find a way to keep resources, examples, and instructions always one-two clicks away 
-* keep a curated list of community components and re-usable pieces
-
+* keep a curated list of community components and re-usable pieces 
+* include blender, or some alternative  
+    * more complete experience  
+    * more efficient scenes 
+    * greater possibilities with less frustration  
 
 __Improved steps:__ create & save a finished demo for each 
 1. VR, storytelling & UX   
@@ -83,7 +86,6 @@ __Improved steps:__ create & save a finished demo for each
         * No animations   
         * No interactions
 6. Entity/Component ...
-
 
 
 
