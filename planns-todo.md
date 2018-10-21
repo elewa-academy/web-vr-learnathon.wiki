@@ -14,9 +14,15 @@ __Ideas for improvement:__
 * create more and simpler examples  
     * organize them in a vr-navigable memory palace  
     * host them on gh-pages? replit? other?  
+* think sooner about interactions  
+    * what is easy & what is hard  
+    * what can be found, what needs to be custom
+    * plan them intentionally, not for their own sake  
+* find a way to keep resources, examples, and instructions always one-two clicks away 
+* keep a curated list of community components and re-usable pieces
 
 
-__Improved steps:__ create & save a demo a finished version for each 
+__Improved steps:__ create & save a finished demo for each 
 1. VR, storytelling & UX   
     1. Learning Objectives   
         * Be aware of possibilities & limitations  
@@ -42,19 +48,40 @@ __Improved steps:__ create & save a demo a finished version for each
 3. Block-out: Primitives
     1. Learning Objectives  
         * Feeling VR space, in/out of headset all the time 
-        * 
+        * Creating space
     2. Constraints  
         * Yes primitives
         * Yes a-entities with _only_ position, scale, rotation (as containers)
-        * No movement   
+        * No movement in scene 
+        * No animations   
         * No sound  
         * No custom lights
 4. Block-out: Ambiance
-    1. Objectives
-    2. Constraints
+    1. Learning Objectives  
+        * Feeling VR space, in/out of headset all the time 
+        * Creating mood
+    2. Constraints  
+        * Yes primitives
+        * Yes a-entities with _only_ position, scale, rotation (as containers)  
+        * Yes sounds  
+        * Yes lights  
+        * No movement in scene 
+        * No animations   
+        * No external assets
 5. Block-out: Assets
-    1. Objectives
-    2. Constraints
+    1. Learning Objectives  
+        * Feeling VR space, in/out of headset all the time 
+        * Creating environments 
+    2. Constraints  
+        * Yes primitives
+        * Yes a-entities with _only_ position, scale, rotation (as containers)  
+        * Yes sounds  
+        * Yes lights  
+        * Yes external assets
+        * No movement in scene 
+        * No animations   
+        * No interactions
+6. Entity/Component ...
 
 
 
@@ -67,12 +94,4 @@ __Improved steps:__ create & save a demo a finished version for each
 
 
 
-think about interactions sooner
-	clear list of what's easy and what's hard
-		fit with steps
 
-curated list of custom components
-	ie.
-		environment - easy
-		physics - medium->hard
-		checkpoints - medium
