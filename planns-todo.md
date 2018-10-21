@@ -16,8 +16,8 @@ __Ideas for improvement:__
     * host them on gh-pages? replit? other?  
 
 
-__Improved steps:__  
-0. VR, storytelling & UX   
+__Improved steps:__ create & save a demo a finished version for each 
+1. VR, storytelling & UX   
     1. Learning Objectives   
         * Be aware of possibilities & limitations  
         * Storyboards for simple & clear scenarios  
@@ -32,14 +32,14 @@ __Improved steps:__
         * No computers
         * One-sentence scenarios
         * 
-1. Aframe workflow and scene
+2. Aframe workflow and scene
     1. Learning Objectives
         * Aframe inspector 
         * Repl.it (or alternative)  
         * navigating the docs 
     2. Constraints    
         * Read-only, no modifying the scene
-2. Block-out: Primitives
+3. Block-out: Primitives
     1. Learning Objectives  
         * Feeling VR space, in/out of headset all the time 
         * 
@@ -49,10 +49,10 @@ __Improved steps:__
         * No movement   
         * No sound  
         * No custom lights
-3. Block-out: Ambiance
+4. Block-out: Ambiance
     1. Objectives
     2. Constraints
-3. Block-out: Assets
+5. Block-out: Assets
     1. Objectives
     2. Constraints
 
