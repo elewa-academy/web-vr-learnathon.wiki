@@ -17,8 +17,8 @@ __Ideas for improvement:__
 
 
 __Improved steps:__  
-0. VR, storytelling & UX  
-    1. Learning Objectives  
+0. VR, storytelling & UX   
+    1. Learning Objectives   
         * Be aware of possibilities & limitations  
         * Storyboards for simple & clear scenarios  
         * Learn roles on a team & how to share work  
