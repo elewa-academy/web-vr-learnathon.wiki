@@ -25,6 +25,9 @@ __Ideas for improvement:__
     * more complete experience  
     * more efficient scenes 
     * greater possibilities with less frustration  
+* improve the teamwork
+    * ensure that all the members of a team know what are the other members working on 
+    * (suggestion) give to members a sticker so they could write their names and (profile or what they want to learn/practice more)
 
 __Improved steps:__ create & save a finished demo for each 
 1. VR, storytelling & UX   
